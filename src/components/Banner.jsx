@@ -66,9 +66,9 @@ export const Banner = () => {
                     </span>
                   </h1>
                   <p>
-                    I'm a Computer Science undergrad at Graphic Era Hill University, passionate about
-                    building scalable full-stack applications. I love solving complex problems with clean,
-                    efficient code and exploring modern tech stacks like React, Node.js, and MongoDB.
+                    I’m a Computer Science undergrad at Graphic Era Hill University, passionate about building scalable full‑stack applications. 
+                    <br></br>
+                    I enjoy solving complex problems with clean, efficient code, exploring modern tech stacks like React, Node.js, and MongoDB, and strengthening data structures and algorithms
                   </p>
                   <div className="social-icon">
                     <a href="https://www.linkedin.com/in/sanjay-singh-rawat-2483471a6/" target="_blank" rel="noreferrer">

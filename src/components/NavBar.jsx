@@ -73,7 +73,7 @@ export const NavBar = () => {
 
             {/* Resume link styled differently */}
             <Nav.Link
-              href="https://drive.google.com/file/d/1yaHOZO2hFJcuqEU7D0z2rwF7Tbhqu2JF/view?usp=drive_link"
+              href="https://drive.google.com/file/d/17RdBmrbctWkaTUOYmF5jLwesQMsE1_Pu/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="resume-link"

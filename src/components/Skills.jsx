@@ -9,6 +9,15 @@ import jsLogo from "../assets/img/javascript-logo.svg";
 import mysqlLogo from "../assets/img/mysql-logo.svg";
 import mongodbLogo from "../assets/img/mongodb-logo.svg";
 import pythonLogo from "../assets/img/python-logo.svg";
+import awsLogo from "../assets/img/aws-logo.svg"
+import gitHubLogo from "../assets/img/github-logo.svg"
+import insomniaLogo from "../assets/img/insomnia-logo.svg"
+import nextjsLogo from "../assets/img/nextjs-logo.svg"
+import postmanLogo from "../assets/img/postman-logo.svg"
+import reduxLogo from "../assets/img/redux-logo.svg"
+import sassLogo from "../assets/img/sass-logo.svg"
+import tailwindcssLogo from "../assets/img/tailwindcss-logo.svg"
+import vercelLogo from "../assets/img/vercel-logo.svg"
 
 export const Skills = () => {
   const skills = [
@@ -20,6 +29,15 @@ export const Skills = () => {
     { logo: mysqlLogo, label: "MySQL" },
     { logo: mongodbLogo, label: "MongoDB" },
     { logo: pythonLogo, label: "Python" },
+    { logo: awsLogo, label: "AWS" },
+    { logo: gitHubLogo, label: "GitHub" },
+    { logo: insomniaLogo, label: "Insomnai" },
+    { logo: nextjsLogo, label: "Next.js" },
+    { logo: postmanLogo, label: "Postman" },
+    { logo: reduxLogo, label: "Redux" },
+    { logo: sassLogo, label: "Sass" },
+    { logo: tailwindcssLogo, label: "TailwindCSS" },
+    { logo: vercelLogo, label: "Vercel" }
   ];
 
   return (

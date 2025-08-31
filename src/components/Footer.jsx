@@ -1,49 +1,41 @@
-// FOOTER.JSX - WEBSITE FOOTER COMPONENT
-
+// src/components/Footer.jsx
 import { Container, Row, Col } from "react-bootstrap";
-// import { MailchimpForm } from "./MailchimpForm";
-import navIcon1 from "../assets/img/nav-icon1.svg";
-import navIcon2 from "../assets/img/nav-icon2.svg";
-import navIcon3 from "../assets/img/nav-icon3.svg";
-import "./Footer.css"; // Optional custom styles
+import "./Footer.css";
 
 export const Footer = () => {
+  const year = new Date().getFullYear();
+
   return (
-    <footer className="footer">
+    <footer className="footer merged-footer">
       <Container>
-        <Row className="align-items-center">
-          {/* <MailchimpForm /> */}
-          <Col xs={12} sm={6}>
+        <Row className="align-items-center justify-content-between g-3">
+          {/* Left: SSR gradient circle */}
+          <Col xs="auto">
             <div className="footer-logo-circle">SSR</div>
           </Col>
-          <Col xs={12} sm={6} className="text-center text-sm-end">
-            <div className="social-icon">
-              <a
-                href="https://www.linkedin.com/in/sanjay-singh-rawat-2483471a6/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <img src={navIcon1} alt="LinkedIn" />
-              </a>
-              <a
-                href="https://www.instagram.com/sanjayrawat.27/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <img src={navIcon2} alt="Instagram" />
-              </a>
-              <a
-                href="https://github.com/sanjayrawatt"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <img src={navIcon3} alt="GitHub" />
-              </a>
+
+          {/* Right: matching gradient info pill */}
+          <Col xs={12} md className="d-flex justify-content-md-end">
+            <div className="footer-gradient-blurb">
+              Building fast, secure, and scalable web apps—frontend to full‑stack.
             </div>
-            <p>&copy; {new Date().getFullYear()} Sanjay Singh Rawat. All Rights Reserved.</p>
           </Col>
         </Row>
       </Container>
+
+      {/* Bottom bar: year + made with */}
+      <div className="footer-bottom-bar">
+        <Container className="d-flex flex-wrap justify-content-between align-items-center gap-2">
+          <small className="mb-0">
+            © {year} Sanjay Singh Rawat. All Rights Reserved.
+          </small>
+          <small className="mb-0">
+            Made with React, Vite, React‑Bootstrap, and Animate.css
+          </small>
+        </Container>
+      </div>
     </footer>
   );
 };
+
+export default Footer;
