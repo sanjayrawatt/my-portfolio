@@ -31,7 +31,7 @@ export const Skills = () => {
     { logo: pythonLogo, label: "Python" },
     { logo: awsLogo, label: "AWS" },
     { logo: gitHubLogo, label: "GitHub" },
-    { logo: insomniaLogo, label: "Insomnai" },
+    { logo: insomniaLogo, label: "Insomnia" },
     { logo: nextjsLogo, label: "Next.js" },
     { logo: postmanLogo, label: "Postman" },
     { logo: reduxLogo, label: "Redux" },
