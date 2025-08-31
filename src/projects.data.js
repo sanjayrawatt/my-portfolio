@@ -27,7 +27,7 @@ export const projects = [
   // ====== MORE PROJECTS ======
   {
     title: "MERN CRM Application",
-    date: "February 2024",
+    date: "July 2025",
     summary:
       "Customer relationship management app with contacts, deals, activity tracking, and analytics dashboards for sales workflows.",
     tags: ["Fullstack", "Web App"],
@@ -37,7 +37,7 @@ export const projects = [
   },
   {
     title: "Urvann — Plant Store",
-    date: "January 2024",
+    date: "August 2025",
     summary:
       "E‑commerce experience for plants with catalog, cart, orders, and secure flows, built on the MERN stack.",
     tags: ["Fullstack", "E-commerce"],
@@ -47,7 +47,7 @@ export const projects = [
   },
   {
     title: "Food Delivery App",
-    date: "December 2023",
+    date: "May 2025",
     summary:
       "Food ordering and delivery flow with restaurant listings, cart, checkout, and order tracking.",
     tags: ["Fullstack", "Web App"],
