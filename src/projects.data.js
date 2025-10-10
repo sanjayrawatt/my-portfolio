@@ -9,7 +9,7 @@ export const projects = [
     tags: ["AI/ML", "Workflow Automation", "Data Processing"],
     stack: ["Python", "Pandas", "Scikit‑learn", "Streamlit", "NumPy", "OpenPyXL", "Jupyter Notebook"],
     code: "https://github.com/sanjayrawatt/ai-workflow-tool",
-    live: "https://github.com/sanjayrawatt/ai-workflow-tool",
+    live: "https://ai-workflow-tool-ayicuduwnom9ttcknnrv9y.streamlit.app/",
     featured: true,
   },
   {
@@ -20,7 +20,7 @@ export const projects = [
     tags: ["Cloud Storage", "Fullstack", "Secure File Access"],
     stack: ["React", "Node JS", "Express", "MongoDB", "AWS", "JWT", "CryptoJS", "Tailwind"],
     code: "https://github.com/sanjayrawatt/cloud-storage-client",
-    live: "https://github.com/sanjayrawatt/ai-workflow-tool",
+    live: "https://my-secure-cloud-storage.netlify.app/",
     featured: true,
   },
 

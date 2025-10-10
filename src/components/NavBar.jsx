@@ -105,7 +105,7 @@ export const NavBar = () => {
                 <img src={linkedinIcon} alt="LinkedIn" />
               </a>
               <a
-                href="https://leetcode.com/u/dameons_caraxes/"
+                href="https://leetcode.com/u/daemon_T/"
                 target="_blank"
                 rel="noreferrer"
               >
