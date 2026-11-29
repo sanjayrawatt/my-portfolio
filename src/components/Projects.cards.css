@@ -95,27 +95,6 @@
   filter: saturate(115%) brightness(110%);
 }
 
-/* 2) Animated subtle sheen across the card on hover */
-.project-card::after {
-  content: "";
-  position: absolute;
-  inset: -40% -60%;
-  background: conic-gradient(
-    from 180deg at 50% 50%,
-    rgba(255,255,255,0.06),
-    rgba(255,255,255,0.0) 30% 70%,
-    rgba(255,255,255,0.06) 100%
-  );
-  transform: rotate(0deg) translateZ(0);
-  opacity: 0;
-  transition: opacity 220ms ease, transform 6s linear;
-  pointer-events: none;
-}
-.project-card:hover::after {
-  opacity: 1;
-  transform: rotate(360deg) translateZ(0); /* slow conic sweep */
-}
-
 /* 3) Stronger hover elevation + slight scale */
 .project-card:hover {
   transform: translateY(-3px) scale(1.01);
@@ -448,7 +427,11 @@ html { scroll-behavior: smooth; }
 .tag-colored {
   font-weight: 800;
   color: #0b1220 !important;   /* dark text for bright pills by default */
+  background: #e2e8f0 !important;
   border: none;
+}
+.tag-colored[data-label="SaaS"] {
+  background: #f472b6 !important;
 }
 
 /* Tag-specific hues */
