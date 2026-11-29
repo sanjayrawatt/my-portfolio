@@ -1,7 +1,7 @@
 export const site = {
   name: "Sanjay Singh Rawat",
   email: "sanjaysinghrawatk@gmail.com",
-  url: "https://sanjay-singh-rawat-portfolio.netlify.app/",
+  url: "https://sanjay-rawat-portfolio.netlify.app/",
   resumeUrl: "https://drive.google.com/file/d/17RdBmrbctWkaTUOYmF5jLwesQMsE1_Pu/view?usp=sharing",
   links: {
     linkedin: "https://www.linkedin.com/in/sanjay-singh-rawat-2483471a6/",
