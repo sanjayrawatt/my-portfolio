@@ -1,12 +1,43 @@
-# React + Vite
+# Sanjay Singh Rawat — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio built with React 19, TypeScript, Vite and React-Bootstrap.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```bash
+npm install
+cp .env.example .env.local   # then fill in the EmailJS values
+npm run dev
+```
 
-## Expanding the ESLint configuration
+## Scripts
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Command             | What it does                               |
+| ------------------- | ------------------------------------------ |
+| `npm run dev`       | Start the dev server (http://localhost:5173) |
+| `npm run build`     | Type-check and build to `dist/`            |
+| `npm run preview`   | Serve the production build locally         |
+| `npm run lint`      | Run ESLint                                 |
+| `npm run typecheck` | Run the TypeScript compiler only           |
+
+## Editing content
+
+All text lives in `src/data/`:
+
+- `site.ts` — name, email, resume and social links
+- `experience.ts` — work experience
+- `projects.ts` — projects (`featured: true` shows them at the top)
+- `skills.ts` — skill logos in the scrolling strip
+
+## Contact form
+
+The form sends mail through [EmailJS](https://www.emailjs.com/). Set these env vars locally in `.env.local`
+and on the hosting platform:
+
+```
+VITE_EMAILJS_SERVICE_ID=
+VITE_EMAILJS_TEMPLATE_ID=
+VITE_EMAILJS_PUBLIC_KEY=
+```
+
+The template receives `name`, `email`, `phone`, `time` and `message`.
